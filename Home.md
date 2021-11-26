@@ -16,3 +16,5 @@ AMIKO coins.
 promote the vision of ElvenLand.
 ● Businesses such as shops that display our stickers or information on our products may
 also earn AMIKO
+
+Telegram:  https://t.me/amikoCoin
